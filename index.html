@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Prospective Consultants</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <style>
+    body {
+      background: linear-gradient(to right, #000, #444);
+      color: white;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .table-wrapper {
+      margin: 40px auto;
+      max-width: 95%;
+    }
+
+    .custom-table {
+      background-color: #111827 !important;
+      border-collapse: collapse !important;
+      width: 100% !important;
+      color: white !important;
+    }
+
+    .custom-table thead {
+      background-color: #1f2937 !important;
+    }
+
+    .custom-table thead th {
+      color: white !important;
+      font-weight: bold;
+      padding: 15px;
+      text-align: left;
+    }
+
+    .custom-table tbody td {
+      padding: 14px;
+      color: white;
+      border-top: 1px solid #1a1a1a !important;
+      vertical-align: middle;
+    }
+
+    .btn-delete {
+      background-color: #f92d16 !important;
+      color: white !important;
+      border: none !important;
+      padding: 6px 12px !important;
+      border-radius: 6px !important;
+    }
+
+    .btn-delete:hover {
+      background-color: #e65c00 !important;
+    }
+
+    a {
+      color: #F97316 !important;
+      text-decoration: none !important;
+    }
+
+    a:hover {
+      text-decoration: underline !important;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="container table-wrapper">
+    <h2 class="mb-4">Prospective Consultants</h2>
+    <table class=" custom-table">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Phone Number</th>
+          <th>Skills</th>
+          <th>LinkedIn</th>
+          <th>Date Submitted</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Anantika</td>
+          <td>anantika101@gmail.com</td>
+          <td>87989787897</td>
+          <td>python, java</td>
+          <td>N/A</td>
+          <td class="text-secondary">2025-08-04 12:13:01</td>
+          <td><button class="btn-delete">Delete</button></td>
+        </tr>
+        <tr>
+          <td>Ayush Chaturvedi</td>
+          <td>ayushchaturvedi405@gmail.com</td>
+          <td>07065367731</td>
+          <td>python, java, c#, nodejs</td>
+          <td>N/A</td>
+          <td>2025-08-04 10:06:57</td>
+          <td><button class="btn-delete">Delete</button></td>
+        </tr>
+        <tr>
+          <td>Anantika</td>
+          <td>anantika@chlsoftech.com</td>
+          <td>9839829489</td>
+          <td>python</td>
+          <td><a href="https://www.linkedin.com/company/chl-softech/">LinkedIn</a></td>
+          <td>2025-07-24 12:08:50</td>
+          <td><button class="btn-delete">Delete</button></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+</body>
+</html>

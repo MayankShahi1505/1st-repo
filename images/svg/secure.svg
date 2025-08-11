@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 48 48" id="Secure">
+  <path fill="url(#paint0_linear_119_1287)" fill-rule="evenodd" d="M15 17C15 12.0294 19.0294 8 24 8C28.9706 8 33 12.0294 33 17V18H35V17C35 10.9249 30.0751 6 24 6C17.9249 6 13 10.9249 13 17V18H15V17ZM31 18V17C31 13.134 27.866 10 24 10C20.134 10 17 13.134 17 17V18H19V17C19 14.2386 21.2386 12 24 12C26.7614 12 29 14.2386 29 17V18H31Z" clip-rule="evenodd"></path>
+  <path fill="url(#paint1_linear_119_1287)" fill-rule="evenodd" d="M17 20H37V40H11V20H15V18H11C9.89543 18 9 18.8954 9 20V40C9 41.1046 9.89543 42 11 42H37C38.1046 42 39 41.1046 39 40V20C39 18.8954 38.1046 18 37 18H17V20Z" clip-rule="evenodd"></path>
+  <path fill="url(#paint2_linear_119_1287)" fill-rule="evenodd" d="M32.9999 26H15V24H32.9999V26Z" clip-rule="evenodd"></path>
+  <path fill="url(#paint3_linear_119_1287)" fill-rule="evenodd" d="M32.9999 31H15V29H32.9999V31Z" clip-rule="evenodd"></path>
+  <path fill="url(#paint4_linear_119_1287)" fill-rule="evenodd" d="M32.9999 36H15V34H32.9999V36Z" clip-rule="evenodd"></path>
+  <defs>
+    <linearGradient id="paint0_linear_119_1287" x1="24" x2="24" y1="6" y2="18" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0e549b" class="stopColord53369 svgShape"></stop>
+      <stop offset="1" stop-color="#6d9ccb" class="stopColorcbad6d svgShape"></stop>
+    </linearGradient>
+    <linearGradient id="paint1_linear_119_1287" x1="24" x2="24" y1="18" y2="42" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0e549b" class="stopColord53369 svgShape"></stop>
+      <stop offset="1" stop-color="#6d9ccb" class="stopColorcbad6d svgShape"></stop>
+    </linearGradient>
+    <linearGradient id="paint2_linear_119_1287" x1="24" x2="24" y1="24" y2="26" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0e549b" class="stopColord53369 svgShape"></stop>
+      <stop offset="1" stop-color="#6d9ccb" class="stopColorcbad6d svgShape"></stop>
+    </linearGradient>
+    <linearGradient id="paint3_linear_119_1287" x1="24" x2="24" y1="29" y2="31" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0e549b" class="stopColord53369 svgShape"></stop>
+      <stop offset="1" stop-color="#6d9ccb" class="stopColorcbad6d svgShape"></stop>
+    </linearGradient>
+    <linearGradient id="paint4_linear_119_1287" x1="24" x2="24" y1="34" y2="36" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0e549b" class="stopColord53369 svgShape"></stop>
+      <stop offset="1" stop-color="#6d9ccb" class="stopColorcbad6d svgShape"></stop>
+    </linearGradient>
+  </defs>
+</svg>
